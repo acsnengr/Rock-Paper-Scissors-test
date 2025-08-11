@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="styles/12-rock-paper-scissors.css" />
+  </head>
+  <body>
+    <p>Rock Paper Scissors</p>
+
+    <!-- Rock Button -->
+    <button
+      onClick="
+      playGame('rock');
+      "
+    >
+      Rock
+    </button>
+
+    <!-- Paper Button -->
+    <button
+      onClick="
+      playGame('paper');
+      "
+    >
+      Paper
+    </button>
+
+    <!-- Scissors Button -->
+    <button
+      onClick="
+      playGame('scissors');
+      "
+    >
+      Scissors
+    </button>
+
+    <p>Wins</p>
+    <p>Losses</p>
+    <p>Ties</p>
+
+    <button
+      onClick="
+      score.wins = 0;
+      score.losses = 0;
+      score.ties = 0;
+    "
+    >
+      Reset Score
+    </button>
+    <script src="scripts/12-rock-paper-scissors.js"></script>
+  </body>
+</html>
